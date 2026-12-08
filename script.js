@@ -192,12 +192,13 @@ if (contactForm) {
         const category = document.getElementById('contact-category').value;
         const message = document.getElementById('contact-message').value.trim();
 
-        const subject = category + ' – ' + name;
+        const T = window.MG_T || (x => x);
+        const subject = T(category) + ' – ' + name;
         const body = message
-            + '\n\n──────────────────\nGönderen: ' + name
-            + '\nE-posta: ' + email
-            + '\nKategori: ' + category
-            + '\nTarih: ' + new Date().toLocaleString('tr-TR');
+            + '\n\n──────────────────\n' + T('Gönderen') + ': ' + name
+            + '\n' + T('E-posta') + ': ' + email
+            + '\n' + T('Kategori') + ': ' + T(category)
+            + '\n' + T('Tarih') + ': ' + new Date().toLocaleString('tr-TR');
 
         const mailtoLink = 'mailto:mugol.education.help@gmail.com?subject='
             + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
@@ -231,12 +232,12 @@ window.resetContactForm = function() {
     if (!box || !ta) return;
 
     var TPL = {
-        oneri:    { cat: '💡 Öneri',          text: 'Merhaba, MuGöl PORTAL için bir önerim var: ' },
-        ozellik:  { cat: '💡 Öneri',          text: 'Merhaba, portalda şu özelliğin olmasını çok isterim: ' },
-        hata:     { cat: '🐛 Hata Bildirimi', text: 'Merhaba, bir hata ile karşılaştım.\nNerede: \nNe oldu: \nCihaz / tarayıcı: ' },
-        destek:   { cat: '🆘 Destek Talebi',  text: 'Merhaba, yardıma ihtiyacım var. Sorunum şu: ' },
-        is:       { cat: '🤝 İş Birliği',     text: 'Merhaba, sizinle iş birliği yapmak istiyorum. Teklifim: ' },
-        tesekkur: { cat: '💬 Diğer',          text: 'Merhaba, MuGöl PORTAL için teşekkür etmek istedim. ' }
+        oneri:    { cat: '💡 Öneri', get text() { return (window.MG_T ? window.MG_T('Merhaba, MuGöl PORTAL için bir önerim var: ') : 'Merhaba, MuGöl PORTAL için bir önerim var: '); } },
+        ozellik:  { cat: '💡 Öneri', get text() { return (window.MG_T ? window.MG_T('Merhaba, portalda şu özelliğin olmasını çok isterim: ') : 'Merhaba, portalda şu özelliğin olmasını çok isterim: '); } },
+        hata:     { cat: '🐛 Hata Bildirimi', get text() { return (window.MG_T ? window.MG_T('Merhaba, bir hata ile karşılaştım.\nNerede: \nNe oldu: \nCihaz / tarayıcı: ') : 'Merhaba, bir hata ile karşılaştım.\nNerede: \nNe oldu: \nCihaz / tarayıcı: '); } },
+        destek:   { cat: '🆘 Destek Talebi', get text() { return (window.MG_T ? window.MG_T('Merhaba, yardıma ihtiyacım var. Sorunum şu: ') : 'Merhaba, yardıma ihtiyacım var. Sorunum şu: '); } },
+        is:       { cat: '🤝 İş Birliği', get text() { return (window.MG_T ? window.MG_T('Merhaba, sizinle iş birliği yapmak istiyorum. Teklifim: ') : 'Merhaba, sizinle iş birliği yapmak istiyorum. Teklifim: '); } },
+        tesekkur: { cat: '💬 Diğer', get text() { return (window.MG_T ? window.MG_T('Merhaba, MuGöl PORTAL için teşekkür etmek istedim. ') : 'Merhaba, MuGöl PORTAL için teşekkür etmek istedim. '); } }
     };
     var lastTpl = '';   // mesaja en son eklenen şablon metni
 
@@ -496,13 +497,19 @@ const searchModal = document.getElementById('searchModal');
 const searchInput = document.getElementById('searchInput');
 const searchIndex =[];
 
-document.querySelectorAll('.app-card[href]').forEach(card => {
-    searchIndex.push({
-        name: card.querySelector('h3')?.textContent || '',
-        img: card.querySelector('img')?.src || '',
-        url: card.getAttribute('href')
+function buildSearchIndex() {
+    searchIndex.length = 0;
+    document.querySelectorAll('.app-card[href]').forEach(card => {
+        searchIndex.push({
+            name: card.querySelector('h3')?.textContent || '',
+            img: card.querySelector('img')?.src || '',
+            url: card.getAttribute('href')
+        });
     });
-});
+}
+buildSearchIndex();
+// Dil değişince arama listesi yeni dildeki adlarla yenilenir
+if (window.MG_I18N) window.MG_I18N.onChange(buildSearchIndex);
 
 function openSearch() {
     if (searchModal) {
@@ -599,23 +606,29 @@ const translations = {
 };
 
 function applyLanguage(lang) {
-    const t = translations[lang];
-    // Dil butonlarını güncelle
-    document.querySelectorAll('.lang-btn').forEach(btn => {
-        btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
-    });
-    localStorage.setItem('mugol-lang', lang);
+    // Dil katmanı: i18n.js (MG_I18N). Seçimi kaydeder, metinleri çevirir, düğmeleri günceller.
+    if (window.MG_I18N) {
+        window.MG_I18N.setLang(lang);
+    } else {
+        document.querySelectorAll('.lang-btn').forEach(btn => {
+            btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
+        });
+        localStorage.setItem('mugol-lang', lang);
+    }
 }
 
-// Dil butonları click
-document.querySelectorAll('.lang-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-        applyLanguage(btn.getAttribute('data-lang'));
+// Dil butonları (Ayarlar + ana ekran) i18n.js içinde de dinlenir; burada yalnızca
+// i18n.js yüklenemediğinde yedek olarak çalışır.
+if (!window.MG_I18N) {
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+            applyLanguage(btn.getAttribute('data-lang'));
+        });
     });
-});
+}
 
-const savedLang = localStorage.getItem('mugol-lang') || 'tr';
-applyLanguage(savedLang);
+const savedLang = (window.MG_I18N ? window.MG_I18N.lang() : (localStorage.getItem('mugol-lang') || 'en'));
+if (!window.MG_I18N) applyLanguage(savedLang);
 
 // =========================================================
 // 14. PWA YÜKLEME SİSTEMİ
@@ -1436,7 +1449,13 @@ window.closeAdblockWarning = function() {
     }
     var cached = null;
     try { cached = JSON.parse(localStorage.getItem(CACHE) || 'null'); } catch (e) {}
-    render(cached && cached.length ? cached : fallback);
+    function isEN() { return !!(window.MG_I18N && window.MG_I18N.lang() === 'en'); }
+    function paint() {
+        if (isEN()) render(window.MG_I18N.data.quotes);
+        else render(cached && cached.length ? cached : fallback);
+    }
+    paint();
+    if (window.MG_I18N) window.MG_I18N.onChange(paint);
     /* Edebiyat verisini arka planda çek (CORS gerekmez); başarısız olursa mevcut söz kalır */
     try {
         var s = document.createElement('script');
@@ -1444,7 +1463,8 @@ window.closeAdblockWarning = function() {
         s.onload = function () {
             try {
                 if (typeof localQuotesData !== 'undefined' && localQuotesData.length) {
-                    render(localQuotesData);
+                    cached = localQuotesData;
+                    if (!isEN()) render(localQuotesData);
                     try { localStorage.setItem(CACHE, JSON.stringify(localQuotesData)); } catch (e) {}
                 }
             } catch (e) {}
@@ -1481,10 +1501,21 @@ window.closeAdblockWarning = function() {
     }
     var cached = null;
     try { cached = JSON.parse(localStorage.getItem(CACHE) || 'null'); } catch (e) {}
-    if (!render(cached)) render(fallback);
+    function isEN() { return !!(window.MG_I18N && window.MG_I18N.lang() === 'en'); }
+    function paint() {
+        if (isEN()) {
+            var L = window.MG_I18N.data.hadith, q = L[(dayNum() + 7) % L.length];
+            textEl.textContent = q.text;
+            if (srcEl) srcEl.textContent = q.source;
+            return;
+        }
+        if (!render(cached)) render(fallback);
+    }
+    paint();
+    if (window.MG_I18N) window.MG_I18N.onChange(paint);
     try {
         fetch(SRC, { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (data) {
-            if (data && render(data)) { try { localStorage.setItem(CACHE, JSON.stringify(onlyHadith(data))); } catch (e) {} }
+            if (data && (isEN() ? onlyHadith(data).length : render(data))) { cached = onlyHadith(data); try { localStorage.setItem(CACHE, JSON.stringify(cached)); } catch (e) {} }
         }).catch(function () {});
     } catch (e) {}
 })();
@@ -1687,17 +1718,30 @@ window.closeAdblockWarning = function() {
         }).then(function (parts) { var all = [].concat.apply([], parts || []); return all.length ? all : null; });
     }
 
-    var cached = null;
-    try { cached = JSON.parse(localStorage.getItem(CACHE) || 'null'); } catch (e) {}
-    if (cached && cached.day === today() && show(cached.q)) return;
-    show(fallback[dayNum() % fallback.length]);
-    try {
-        loadAll().then(function (list) {
-            if (!list) return;
-            var q = list[(dayNum() + 13) % list.length];
-            if (show(q)) { try { localStorage.setItem(CACHE, JSON.stringify({ day: today(), q: q })); } catch (e) {} }
-        }).catch(function () {});
-    } catch (e) {}
+    function isEN() { return !!(window.MG_I18N && window.MG_I18N.lang() === 'en'); }
+    function initTR() {
+        var cached = null;
+        try { cached = JSON.parse(localStorage.getItem(CACHE) || 'null'); } catch (e) {}
+        if (cached && cached.day === today() && show(cached.q)) return;
+        show(fallback[dayNum() % fallback.length]);
+        try {
+            loadAll().then(function (list) {
+                if (!list || isEN()) return;
+                var q = list[(dayNum() + 13) % list.length];
+                if (show(q)) { try { localStorage.setItem(CACHE, JSON.stringify({ day: today(), q: q })); } catch (e) {} }
+            }).catch(function () {});
+        } catch (e) {}
+    }
+    function initQ() {
+        if (isEN()) {
+            var L = window.MG_I18N.data.questions;
+            show(L[dayNum() % L.length]);
+            return;
+        }
+        initTR();
+    }
+    initQ();
+    if (window.MG_I18N) window.MG_I18N.onChange(initQ);
 })();
 
 

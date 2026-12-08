@@ -1,7 +1,7 @@
 {
   "name": "MuGöl PORTAL",
   "short_name": "MuGöl PORTAL",
-  "description": "Tüm uygulamalarınıza tek noktadan erişin",
+  "description": "Access all your apps from a single point",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
@@ -36,9 +36,9 @@
   ],
   "shortcuts": [
     {
-      "name": "Namaz Vakitleri",
-      "short_name": "Namaz",
-      "description": "Günlük namaz vakitlerini görüntüle",
+      "name": "Prayer Times",
+      "short_name": "Prayer",
+      "description": "View daily prayer times",
       "url": "https://mugol-portal.github.io/mugol.imsak-vakti/",
       "icons": [
         {
@@ -49,9 +49,9 @@
       ]
     },
     {
-      "name": "Hava Durumu",
-      "short_name": "Hava",
-      "description": "Anlık hava durumu bilgisi",
+      "name": "Weather",
+      "short_name": "Weather",
+      "description": "Current weather information",
       "url": "https://mugol-portal.github.io/mugol.havadurumu/",
       "icons": [
         {
@@ -62,9 +62,9 @@
       ]
     },
     {
-      "name": "Takvim & Saat",
-      "short_name": "Takvim",
-      "description": "Tarih, saat ve takvim bilgisi",
+      "name": "Calendar & Clock",
+      "short_name": "Calendar",
+      "description": "View date, time and calendar",
       "url": "https://mugol-portal.github.io/MuGol.bugun/",
       "icons": [
         {
@@ -75,9 +75,9 @@
       ]
     },
     {
-      "name": "Ekonomi & Döviz",
-      "short_name": "Ekonomi",
-      "description": "Güncel döviz ve piyasa verileri",
+      "name": "Economy & Currency",
+      "short_name": "Economy",
+      "description": "Live currency and market data",
       "url": "https://mugol-portal.github.io/mugol.ekonomi/",
       "icons": [
         {
@@ -93,6 +93,6 @@
     "productivity",
     "utilities"
   ],
-  "lang": "tr",
+  "lang": "en",
   "dir": "ltr"
 }

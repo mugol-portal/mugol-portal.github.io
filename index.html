@@ -1,6 +1,8 @@
 <!DOCTYPE html>
-<html lang="tr" data-theme="light">
+<html lang="en" data-theme="light">
 <head>
+    <!-- Dil katmanı (EN/TR) — en üstte yüklenmeli -->
+    <script src="i18n.js"></script>
     <script>
         (function() {
             try {
@@ -54,10 +56,10 @@
       if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',start); else start();
     })();
     </script>
-    <title>MuGöl PORTAL | Dijital Dünyan Tek Bir Portalda</title>
+    <title>MuGöl PORTAL | Your Digital World in One Portal</title>
 
     <!-- ===== TEMEL SEO ===== -->
-    <meta name="description" content="MuGöl PORTAL – Takvim, hava durumu, ekonomi, eğitim, sağlık, deprem takibi, not defteri ve daha fazlası. Tüm dijital uygulamalarınız tek platformda.">
+    <meta name="description" content="MuGöl PORTAL – Calendar, weather, economy, education, health, earthquake tracking, notebook and more. All your digital apps on a single platform.">
     <meta name="author" content="Muhammet Gölpınar">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <link rel="canonical" href="https://mugol-portal.github.io/">
@@ -65,20 +67,21 @@
     <!-- ===== OPEN GRAPH ===== -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://mugol-portal.github.io/">
-    <meta property="og:title" content="MuGöl PORTAL | Dijital Dünyan Tek Bir Portalda">
-    <meta property="og:description" content="Takvim, hava durumu, ekonomi, eğitim, sağlık ve daha fazlası. MuGöl PORTAL ile tüm dijital araçlarınıza tek yerden ulaşın.">
+    <meta property="og:title" content="MuGöl PORTAL | Your Digital World in One Portal">
+    <meta property="og:description" content="Calendar, weather, economy, education, health and more. Access all your digital tools in one place with MuGöl PORTAL.">
     <meta property="og:image" content="https://mugol-portal.github.io/logo.png">
     <meta property="og:image:width" content="512">
     <meta property="og:image:height" content="512">
     <meta property="og:image:alt" content="MuGöl PORTAL Logo">
     <meta property="og:site_name" content="MuGöl PORTAL">
-    <meta property="og:locale" content="tr_TR">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="tr_TR">
 
     <!-- ===== TWITTER CARD ===== -->
     <meta name="twitter:card" content="summary">
     <meta name="twitter:url" content="https://mugol-portal.github.io/">
-    <meta name="twitter:title" content="MuGöl PORTAL | Dijital Dünyan Tek Bir Portalda">
-    <meta name="twitter:description" content="Takvim, hava durumu, ekonomi, eğitim, sağlık ve daha fazlası. Tüm dijital araçlarınıza tek yerden ulaşın.">
+    <meta name="twitter:title" content="MuGöl PORTAL | Your Digital World in One Portal">
+    <meta name="twitter:description" content="Calendar, weather, economy, education, health and more. Access all your digital tools in one place.">
     <meta name="twitter:image" content="https://mugol-portal.github.io/logo.png">
 
     <!-- PWA Meta Etiketleri -->
@@ -342,6 +345,12 @@
         <main class="main-content" role="main">
             <div class="section-header">
                 <h2 class="section-title" id="sectionTitle">Ana Sayfa</h2>
+                <div class="mg-home-lang" id="mgHomeLang" role="group" aria-label="Dil seçimi">
+                    <div class="mg-lang-seg" data-no-i18n>
+                        <button type="button" class="mg-lang-opt active" data-lang="en" lang="en" aria-pressed="true">EN</button>
+                        <button type="button" class="mg-lang-opt" data-lang="tr" lang="tr" aria-pressed="false">TR</button>
+                    </div>
+                </div>
                 <div class="mg-view-toggle" id="mgViewToggle" aria-label="Görünüm modu" title="Grid / Liste Görünümü" style="display:none!important;">
                     <button class="mg-vt-btn active" id="mgViewGrid" aria-label="Grid görünümü" aria-pressed="true">
                         <i class="fas fa-th-large" aria-hidden="true"></i>
@@ -354,6 +363,7 @@
 
             <!-- SAYFA: ANA SAYFA -->
             <div id="page-anasayfa" class="page-section active" role="region" aria-labelledby="sectionTitle">
+
 
                 <!-- Saat & Tarih Widget -->
                 <div class="mg-clock-widget" id="mgClockWidget" data-tod="day">
@@ -1259,8 +1269,8 @@
                             </div>
                         </div>
                         <div class="font-controls" role="group" aria-label="Dil seçimi">
-                            <button class="lang-btn active" data-lang="tr" aria-label="Türkçe">TR</button>
-                            <button class="lang-btn" data-lang="en" aria-label="English">EN</button>
+                            <button class="lang-btn" data-lang="tr" aria-label="Türkçe" lang="tr">TR</button>
+                            <button class="lang-btn active" data-lang="en" aria-label="English" lang="en">EN</button>
                         </div>
                     </div>
 
@@ -2115,6 +2125,7 @@
         });
     })();
     </script>
+    <script>if (window.MG_I18N) window.MG_I18N.flush();</script>
     <script src="script.js"></script>
     <script src="notifications.js"></script>
 
@@ -2529,7 +2540,7 @@
             var blob = blobs[p];
             if (!blob) return;
             var f = new File([blob], fileName(), { type: 'image/png' });
-            navigator.share({ files: [f], title: 'MuGöl PORTAL Teşekkür Belgesi' }).catch(function () {});
+            navigator.share({ files: [f], title: (window.MG_T ? window.MG_T('MuGöl PORTAL Teşekkür Belgesi') : 'MuGöl PORTAL Teşekkür Belgesi') }).catch(function () {});
         }
 
         /* Menüden aç */
@@ -3784,7 +3795,8 @@
         'use strict';
 
         var PORTAL_URL  = 'https://mugol-portal.github.io/';
-        var PORTAL_TITLE = 'MuGöl PORTAL — Dijital Dünyan Tek Bir Portalda';
+        var PORTAL_TITLE_TR = 'MuGöl PORTAL — Dijital Dünyan Tek Bir Portalda';
+        function ptitle() { return window.MG_T ? window.MG_T(PORTAL_TITLE_TR) : PORTAL_TITLE_TR; }
         /* Play Store linki — buraya kendi uygulama ID'nizi yazın */
         var PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=com.mugol.portal2';
 
@@ -3814,7 +3826,7 @@
         if (navigator.share && nativeBtn) {
             nativeBtn.style.display = 'flex';
             nativeBtn.addEventListener('click', function() {
-                navigator.share({ title: PORTAL_TITLE, url: PORTAL_URL })
+                navigator.share({ title: ptitle(), url: PORTAL_URL })
                     .catch(function() {});
             });
         }
@@ -3858,9 +3870,9 @@
 
         /* Sosyal paylaşım butonları */
         var shareLinks = {
-            whatsapp:  'https://wa.me/?text=' + encodeURIComponent(PORTAL_TITLE + '\n' + PORTAL_URL),
-            telegram:  'https://t.me/share/url?url=' + encodeURIComponent(PORTAL_URL) + '&text=' + encodeURIComponent(PORTAL_TITLE),
-            twitter:   'https://twitter.com/intent/tweet?text=' + encodeURIComponent(PORTAL_TITLE) + '&url=' + encodeURIComponent(PORTAL_URL),
+            whatsapp:  'https://wa.me/?text=' + encodeURIComponent(ptitle() + '\n' + PORTAL_URL),
+            telegram:  'https://t.me/share/url?url=' + encodeURIComponent(PORTAL_URL) + '&text=' + encodeURIComponent(ptitle()),
+            twitter:   'https://twitter.com/intent/tweet?text=' + encodeURIComponent(ptitle()) + '&url=' + encodeURIComponent(PORTAL_URL),
             facebook:  'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(PORTAL_URL)
         };
         document.querySelectorAll('.mg-share-opt').forEach(function(btn) {

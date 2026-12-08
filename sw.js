@@ -8,7 +8,7 @@
 'use strict';
 
 var CACHE_PREFIX = 'mugol-mobil-';
-var CACHE_NAME   = CACHE_PREFIX + 'v10';   /* Değişiklik yayınlarken sürümü artır: v2, v3 … */
+var CACHE_NAME   = CACHE_PREFIX + 'v11';   /* Değişiklik yayınlarken sürümü artır: v2, v3 … */
 var NAV_TIMEOUT  = 4000;                  /* Ağ bu sürede yanıt vermezse önbellekten aç */
 
 /* Konumlar sw.js'e göre çözülür */
@@ -19,6 +19,7 @@ var SHELL = [
     'favicon.ico',
     'style.css',
     'script.js',
+    'i18n.js',
     'notifications.js',
     'bildirim/bildirim.png',   /* açılış bildirimi resmi — dosya adı notifications.js ile aynı olmalı */
     'logo.png',
@@ -213,12 +214,13 @@ function navigationResponse(event) {
             }, Promise.resolve(null));
         }).then(function (hit) {
             return hit || new Response(
-                '<!DOCTYPE html><html lang="tr"><meta charset="utf-8">' +
+                '<!DOCTYPE html><html lang="en"><meta charset="utf-8">' +
                 '<meta name="viewport" content="width=device-width,initial-scale=1">' +
-                '<title>Çevrimdışı</title>' +
+                '<title>Offline</title>' +
                 '<body style="font-family:sans-serif;text-align:center;padding:3rem 1.5rem;">' +
-                '<h2>Çevrimdışısınız</h2>' +
-                '<p>MuGöl PORTAL henüz bu cihaza kaydedilmemiş. Bir kez internetle açın, sonra çevrimdışı da girebilirsiniz.</p>' +
+                '<h2>You are offline</h2>' +
+                '<p>MuGöl PORTAL has not been saved to this device yet. Open it once while online, then you can use it offline too.</p>' +
+                '<p style="opacity:.7">MuGöl PORTAL henüz bu cihaza kaydedilmemiş. Bir kez internetle açın.</p>' +
                 '</body></html>',
                 { status: 503, headers: { 'Content-Type': 'text/html; charset=utf-8' } }
             );

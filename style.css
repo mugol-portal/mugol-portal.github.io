@@ -11682,3 +11682,38 @@ html body #splash-screen .splash-rain::before {
 @keyframes mgSpBokeh { from { transform: translateY(-14px); } to { transform: translateY(14px); } }
 html.mg-lite body #splash-screen .splash-rain::before { display: none; }
 @media (prefers-reduced-motion: reduce) { html body #splash-screen .splash-rain::before { animation: none; } }
+
+
+/* ═══════════════════════════════════════════════════════════
+   DİL GEÇİŞİ (English / Türkçe) — ana ekran + Ayarlar
+   En sonda durur; diğer stillerden sonra uygulanır.
+═══════════════════════════════════════════════════════════ */
+.mg-home-lang {
+    display: flex; align-items: center; justify-content: flex-end; gap: 8px;
+    margin: 0 0 12px; padding: 0;
+}
+.mg-home-lang > i { color: var(--text-muted); font-size: .95rem; }
+.mg-lang-seg {
+    display: inline-flex; align-items: center; gap: 2px; padding: 3px;
+    border-radius: 999px; background: var(--bg-card);
+    border: 1px solid var(--border-color);
+}
+.mg-lang-opt {
+    -webkit-appearance: none; appearance: none; border: none; outline: none; cursor: pointer;
+    background: transparent; color: var(--text-muted); font-family: inherit;
+    font-weight: 800; font-size: .78rem; line-height: 1; letter-spacing: .2px;
+    padding: 8px 14px; border-radius: 999px; min-height: 32px;
+    transition: background .2s ease, color .2s ease, transform .15s ease;
+    -webkit-tap-highlight-color: transparent;
+}
+.mg-lang-opt:hover { color: var(--primary-color); }
+.mg-lang-opt:active { transform: scale(.96); }
+.mg-lang-opt.active { background: var(--primary-color); color: #fff; box-shadow: 0 2px 8px rgba(0,0,0,.18); }
+.mg-lang-opt:focus-visible { outline: 2px solid var(--primary-color); outline-offset: 2px; }
+/* İngilizce modda Türkçe içerikli "MuGöl Bilgin" bağlantısı gizlenir */
+html[lang="en"] .mg-sq-site { display: none !important; }
+
+/* Dil düğmesi: başlık satırının sağında, kompakt */
+.section-header { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.section-header .mg-home-lang { margin: 0 0 0 auto; flex-shrink: 0; }
+.section-header .mg-lang-opt { padding: 6px 12px; min-height: 28px; font-size: .74rem; }
