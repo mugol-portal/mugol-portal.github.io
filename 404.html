@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>404 · MuGöl PORTAL</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/icon-192.png">
+<script>
+try { var t = localStorage.getItem('mugol-theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+</script>
+<style>
+:root{--bg:#f4f7fe;--card:#fff;--text:#0f172a;--muted:#64748b;--primary:#4318ff;color-scheme:light}
+[data-theme="dark"]{--bg:#0b0f19;--card:#1e293b;--text:#f8fafc;--muted:#94a3b8;--primary:#6366f1;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:var(--bg);color:var(--text);
+font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.box{max-width:440px;width:100%;text-align:center;background:var(--card);border-radius:24px;padding:40px 28px;
+box-shadow:0 20px 40px -12px rgba(0,0,0,.15)}
+.code{font-size:5rem;font-weight:800;line-height:1;margin:0;background:linear-gradient(135deg,#4318ff,#00d2ff);
+-webkit-background-clip:text;background-clip:text;color:transparent}
+h1{font-size:1.4rem;margin:16px 0 8px}
+p{color:var(--muted);margin:0 0 28px;line-height:1.5}
+a{display:inline-block;background:var(--primary);color:#fff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:14px}
+a:focus-visible{outline:3px solid var(--text);outline-offset:3px}
+</style>
+</head>
+<body>
+<main class="box">
+  <p class="code" aria-hidden="true">404</p>
+  <h1 id="t">Sayfa bulunamadı</h1>
+  <p id="d">Aradığın sayfa taşınmış ya da hiç var olmamış olabilir.</p>
+  <a id="b" href="/">Ana Sayfaya Dön</a>
+</main>
+<script>
+(function () {
+  var L = {
+    tr: ['Sayfa bulunamadı', 'Aradığın sayfa taşınmış ya da hiç var olmamış olabilir.', 'Ana Sayfaya Dön'],
+    en: ['Page not found', 'The page you’re looking for may have moved or never existed.', 'Back to Home'],
+    de: ['Seite nicht gefunden', 'Die gesuchte Seite wurde verschoben oder hat nie existiert.', 'Zur Startseite'],
+    fr: ['Page introuvable', 'La page que vous cherchez a peut-être été déplacée ou n’a jamais existé.', 'Retour à l’accueil'],
+    es: ['Página no encontrada', 'La página que buscas puede haberse movido o no haber existido nunca.', 'Volver al inicio'],
+    ru: ['Страница не найдена', 'Возможно, страница была перемещена или никогда не существовала.', 'На главную']
+  };
+  var lang = null;
+  try { lang = localStorage.getItem('mugol-lang'); } catch (e) {}
+  if (!L[lang]) {
+    var prefs = navigator.languages || [navigator.language || ''];
+    for (var i = 0; i < prefs.length && !L[lang]; i++) lang = String(prefs[i]).toLowerCase().split('-')[0];
+  }
+  if (!L[lang]) lang = 'en';
+  var s = L[lang];
+  document.documentElement.lang = lang;
+  document.getElementById('t').textContent = s[0];
+  document.getElementById('d').textContent = s[1];
+  document.getElementById('b').textContent = s[2];
+  document.title = '404 · ' + s[0] + ' · MuGöl PORTAL';
+})();
+</script>
+</body>
+</html>

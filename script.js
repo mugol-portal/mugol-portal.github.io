@@ -1449,7 +1449,7 @@ window.closeAdblockWarning = function() {
     }
     var cached = null;
     try { cached = JSON.parse(localStorage.getItem(CACHE) || 'null'); } catch (e) {}
-    function isEN() { return !!(window.MG_I18N && window.MG_I18N.lang() === 'en'); }
+    function isEN() { return !!(window.MG_I18N && window.MG_I18N.lang() !== 'tr'); }
     function paint() {
         if (isEN()) render(window.MG_I18N.data.quotes);
         else render(cached && cached.length ? cached : fallback);
@@ -1501,7 +1501,7 @@ window.closeAdblockWarning = function() {
     }
     var cached = null;
     try { cached = JSON.parse(localStorage.getItem(CACHE) || 'null'); } catch (e) {}
-    function isEN() { return !!(window.MG_I18N && window.MG_I18N.lang() === 'en'); }
+    function isEN() { return !!(window.MG_I18N && window.MG_I18N.lang() !== 'tr'); }
     function paint() {
         if (isEN()) {
             var L = window.MG_I18N.data.hadith, q = L[(dayNum() + 7) % L.length];
@@ -1718,7 +1718,7 @@ window.closeAdblockWarning = function() {
         }).then(function (parts) { var all = [].concat.apply([], parts || []); return all.length ? all : null; });
     }
 
-    function isEN() { return !!(window.MG_I18N && window.MG_I18N.lang() === 'en'); }
+    function isEN() { return !!(window.MG_I18N && window.MG_I18N.lang() !== 'tr'); }
     function initTR() {
         var cached = null;
         try { cached = JSON.parse(localStorage.getItem(CACHE) || 'null'); } catch (e) {}
