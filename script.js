@@ -1388,6 +1388,7 @@ window.closeAdblockWarning = function() {
         return false;
     }
     function auto() {
+        if (window.MG_TV) return 'tablet';     /* Android TV: kumandayla en rahat düzen */
         if (isApp()) return 'mobile';
         var w = window.innerWidth; return w <= 700 ? 'mobile' : (w <= 1024 ? 'tablet' : 'desktop');
     }

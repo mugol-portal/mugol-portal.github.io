@@ -7,6 +7,7 @@
     <script src="global/lang-es.js"></script>
     <script src="global/lang-ru.js"></script>
     <script src="global/i18n.js"></script>
+    <script src="global/tv.js"></script>
     <script>
         (function() {
             try {
@@ -20,7 +21,7 @@
         (function() {
             try {
                 var m = localStorage.getItem('mugol-layout-mode');
-                if (['mobile','tablet','desktop'].indexOf(m) < 0) { var w = window.innerWidth, app = (document.referrer || '').indexOf('android-app://') === 0 || window.navigator.standalone === true || window.matchMedia('(display-mode: standalone)').matches || window.matchMedia('(display-mode: fullscreen)').matches; m = app ? 'mobile' : (w <= 700 ? 'mobile' : (w <= 1024 ? 'tablet' : 'desktop')); }
+                if (['mobile','tablet','desktop'].indexOf(m) < 0) { var w = window.innerWidth, app = (document.referrer || '').indexOf('android-app://') === 0 || window.navigator.standalone === true || window.matchMedia('(display-mode: standalone)').matches || window.matchMedia('(display-mode: fullscreen)').matches; m = window.MG_TV ? 'tablet' : app ? 'mobile' : (w <= 700 ? 'mobile' : (w <= 1024 ? 'tablet' : 'desktop')); }
                 document.documentElement.classList.add('mg-mode-' + m);
             } catch (e) { document.documentElement.classList.add('mg-mode-mobile'); }
         })();
@@ -272,9 +273,9 @@
         </div>
     </div>
 
-    <div class="sidebar-overlay" id="sidebarOverlay" aria-hidden="true"></div>
-
     <div class="layout">
+        <!-- Karartma, yan menüyle aynı katmanda olmalı; yoksa .layout (position:fixed) menüyü karartmanın altında bırakıyor -->
+        <div class="sidebar-overlay" id="sidebarOverlay" aria-hidden="true"></div>
         <aside class="sidebar" id="sidebar" role="navigation" aria-label="Ana Menü">
             <div class="menu-title" aria-hidden="true">MENÜ</div>
 
