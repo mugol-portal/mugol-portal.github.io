@@ -8,7 +8,7 @@
 'use strict';
 
 var CACHE_PREFIX = 'mugol-mobil-';
-var CACHE_NAME   = CACHE_PREFIX + 'v16';   /* Değişiklik yayınlarken sürümü artır: v2, v3 … */
+var CACHE_NAME   = CACHE_PREFIX + 'v17';   /* Değişiklik yayınlarken sürümü artır: v2, v3 … */
 var NAV_TIMEOUT  = 4000;                  /* Ağ bu sürede yanıt vermezse önbellekten aç */
 
 /* Konumlar sw.js'e göre çözülür */
