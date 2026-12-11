@@ -583,4 +583,267 @@ window.MG_LANGS.fr = {
 "Yeni": "Nouveau", // "New"
 "Tamam": "OK", // "OK"
 "Bildirim": "Notification", // "Notification"
+"Favorilerim": "Mes favoris", // "My Favorites"
+"Uygulamalarda ara": "Rechercher des applis", // "Search apps"
+"Bu sayfada ara…": "Rechercher sur cette page…", // "Search this page…"
+"✓ Onayla": "✓ Confirmer", // "✓ Confirm"
+"İçeriğe geç": "Aller au contenu", // "Skip to content"
+"Çerez bildirimi": "Avis sur les cookies", // "Cookie notice"
+"Bu site, tercihlerinizi hatırlamak için tarayıcı depolamasını, reklamlar için ise Google çerezlerini kullanır.": "Ce site utilise le stockage du navigateur pour retenir vos préférences et des cookies Google pour la publicité.", // "This site uses browser storage to remember your preferences and Google cookies for ads."
+"Anladım": "J’ai compris", // "Got it"
+"📺 Kumanda: ok tuşlarıyla gez, OK ile aç, Geri ile kapat.": "📺 Télécommande : flèches pour se déplacer, OK pour ouvrir, Retour pour fermer.", // "📺 Remote: move with the arrow keys, OK to open, Back to close."
+};
+
+
+/* Günün sözü / hadisi / sorusu — bu dildeki içerik */
+window.MG_LANGS_DATA = window.MG_LANGS_DATA || {};
+window.MG_LANGS_DATA.fr = {
+ "quotes": [
+  {
+   "authorName": "Sabahattin Ali",
+   "text": "Si la vie a un seul sens en ce monde, c’est d’aimer.",
+   "book": "La Madone au manteau de fourrure"
+  },
+  {
+   "authorName": "Fiodor Dostoïevski",
+   "text": "Chacun de nous est coupable devant tous, pour tous et pour tout.",
+   "book": "Les Frères Karamazov"
+  },
+  {
+   "authorName": "Oğuz Atay",
+   "text": "Les mots, mon colonel, ne peuvent porter certains sens.",
+   "book": "Jeux dangereux"
+  },
+  {
+   "authorName": "Nâzım Hikmet",
+   "text": "Vivre n’est pas une plaisanterie : il faut vivre avec le plus grand sérieux.",
+   "book": "Sur la vie"
+  },
+  {
+   "authorName": "Cemal Süreya",
+   "text": "La vie est courte, les oiseaux s’envolent.",
+   "book": "Mots d’amour"
+  },
+  {
+   "authorName": "Oscar Wilde",
+   "text": "La vie imite l’art bien plus que l’art n’imite la vie.",
+   "book": "Le Déclin du mensonge"
+  },
+  {
+   "authorName": "Léon Tolstoï",
+   "text": "Toutes les familles heureuses se ressemblent ; chaque famille malheureuse l’est à sa façon.",
+   "book": "Anna Karénine"
+  },
+  {
+   "authorName": "Victor Hugo",
+   "text": "Le suprême bonheur de la vie, c’est la conviction qu’on est aimé.",
+   "book": "Les Misérables"
+  },
+  {
+   "authorName": "Jane Austen",
+   "text": "Aucun charme n’égale la tendresse du cœur.",
+   "book": "Emma"
+  },
+  {
+   "authorName": "Charlotte Brontë",
+   "text": "Je ne suis pas un oiseau, et aucun filet ne me retient : je suis un être humain libre, doté d’une volonté propre.",
+   "book": "Jane Eyre"
+  },
+  {
+   "authorName": "William Shakespeare",
+   "text": "Le monde entier est un théâtre, et tous, hommes et femmes, n’en sont que les acteurs.",
+   "book": "Comme il vous plaira"
+  },
+  {
+   "authorName": "Charles Dickens",
+   "text": "Nul n’est inutile en ce monde s’il allège le fardeau d’autrui.",
+   "book": "L’Ami commun"
+  }
+ ],
+ "hadith": [
+  {
+   "text": "Les meilleurs d’entre vous sont ceux qui apprennent le Coran et l’enseignent.",
+   "source": "Boukhari"
+  },
+  {
+   "text": "Allah ne regarde ni votre apparence ni vos biens, mais vos cœurs et vos actes.",
+   "source": "Muslim"
+  },
+  {
+   "text": "La prière est le pilier de la religion ; celui qui l’abandonne a démoli la religion.",
+   "source": "Tirmidhi"
+  },
+  {
+   "text": "Les actes ne valent que par les intentions.",
+   "source": "Boukhari & Muslim"
+  },
+  {
+   "text": "Aucun de vous ne croit vraiment tant qu’il n’aime pas pour son frère ce qu’il aime pour lui-même.",
+   "source": "Boukhari"
+  },
+  {
+   "text": "Le fort n’est pas celui qui terrasse les gens, mais celui qui se maîtrise dans la colère.",
+   "source": "Boukhari"
+  },
+  {
+   "text": "Une bonne parole est une aumône.",
+   "source": "Boukhari & Muslim"
+  }
+ ],
+ "questions": [
+  {
+   "text": "Quel est le plus grand océan de la Terre ?",
+   "cat": "Culture générale",
+   "opts": [
+    "Océan Atlantique",
+    "Océan Indien",
+    "Océan Pacifique",
+    "Océan Arctique"
+   ],
+   "ans": 2
+  },
+  {
+   "text": "En quelle année le mur de Berlin est-il tombé ?",
+   "cat": "Histoire",
+   "opts": [
+    "1985",
+    "1987",
+    "1989",
+    "1991"
+   ],
+   "ans": 2
+  },
+  {
+   "text": "À quelle vitesse environ la lumière se déplace-t-elle dans le vide (km/s) ?",
+   "cat": "Physique",
+   "opts": [
+    "150 000",
+    "300 000",
+    "30 000",
+    "3 000 000"
+   ],
+   "ans": 1
+  },
+  {
+   "text": "Quelle est la capitale de l’Australie ?",
+   "cat": "Géographie",
+   "opts": [
+    "Sydney",
+    "Melbourne",
+    "Canberra",
+    "Perth"
+   ],
+   "ans": 2
+  },
+  {
+   "text": "Quel est le symbole chimique de l’or ?",
+   "cat": "Chimie",
+   "opts": [
+    "Ag",
+    "Au",
+    "Gd",
+    "Fe"
+   ],
+   "ans": 1
+  },
+  {
+   "text": "Quelle planète est surnommée la planète rouge ?",
+   "cat": "Astronomie",
+   "opts": [
+    "Vénus",
+    "Mars",
+    "Jupiter",
+    "Mercure"
+   ],
+   "ans": 1
+  },
+  {
+   "text": "Qui a peint la Joconde ?",
+   "cat": "Art",
+   "opts": [
+    "Michel-Ange",
+    "Raphaël",
+    "Léonard de Vinci",
+    "Donatello"
+   ],
+   "ans": 2
+  },
+  {
+   "text": "Combien y a-t-il de continents sur Terre ?",
+   "cat": "Géographie",
+   "opts": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "ans": 2
+  },
+  {
+   "text": "Quel est le plus grand désert chaud du monde ?",
+   "cat": "Géographie",
+   "opts": [
+    "Gobi",
+    "Sahara",
+    "Kalahari",
+    "Désert d’Arabie"
+   ],
+   "ans": 1
+  },
+  {
+   "text": "Quelle est la substance naturelle la plus dure ?",
+   "cat": "Sciences",
+   "opts": [
+    "Quartz",
+    "Topaze",
+    "Diamant",
+    "Corindon"
+   ],
+   "ans": 2
+  },
+  {
+   "text": "Qui a écrit « Roméo et Juliette » ?",
+   "cat": "Littérature",
+   "opts": [
+    "Charles Dickens",
+    "William Shakespeare",
+    "Jane Austen",
+    "Mark Twain"
+   ],
+   "ans": 1
+  },
+  {
+   "text": "Quelle est la formule chimique de l’eau ?",
+   "cat": "Chimie",
+   "opts": [
+    "CO₂",
+    "H₂O",
+    "O₂",
+    "NaCl"
+   ],
+   "ans": 1
+  },
+  {
+   "text": "Combien d’os compte le corps humain adulte ?",
+   "cat": "Biologie",
+   "opts": [
+    "186",
+    "206",
+    "226",
+    "256"
+   ],
+   "ans": 1
+  },
+  {
+   "text": "Quel est le plus petit nombre premier ?",
+   "cat": "Mathématiques",
+   "opts": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "ans": 2
+  }
+ ]
 };

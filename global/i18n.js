@@ -25,6 +25,49 @@
 
     /* ═════════════ SÖZLÜK (Türkçe → İngilizce) ═════════════ */
     var DICT = {
+"Genel": "General",
+"Sayfalar aras\u0131 ge\u00e7i\u015f": "Moving between pages",
+"Uygulamalar aras\u0131nda gezinme": "Moving between apps",
+"Men\u00fc ve arama": "Menu and search",
+"Uygulama ara": "Search apps",
+"Bu sayfada ara (yoksa genel arama)": "Search this page (or global search if none)",
+"K\u0131sayol panelini a\u00e7 / kapat": "Open / close the shortcuts panel",
+"Arama, panel ve pencereleri kapat": "Close search, panels and windows",
+"Temay\u0131 de\u011fi\u015ftir": "Switch theme",
+"Grid / liste g\u00f6r\u00fcn\u00fcm\u00fc": "Grid / list view",
+"Men\u00fcy\u00fc a\u00e7 / kapat": "Open / close the menu",
+"Men\u00fcy\u00fc a\u00e7 / kapat (tek tu\u015f)": "Open / close the menu (single key)",
+"Ana Sayfaya git": "Go to Home",
+"Men\u00fcdeki s\u0131radaki \u00f6\u011feye git": "Jump to the nth item in the menu",
+"Klavye K\u0131sayollar\u0131 (bu sayfa)": "Keyboard Shortcuts (this page)",
+"Bir \u00f6nceki bakt\u0131\u011f\u0131n sayfaya d\u00f6n": "Return to the page you were on before",
+"Sonraki / \u00f6nceki sayfa": "Next / previous page",
+"Sonraki / \u00f6nceki uygulamaya ge\u00e7 (ilk bas\u0131\u015f listeye girer)": "Move to the next / previous app (first press enters the list)",
+"Odaktaki kart\u0131n yan\u0131ndaki kartlara ge\u00e7": "Move to the neighbouring card",
+"Odaktaki uygulamay\u0131 a\u00e7": "Open the focused app",
+"Odaktaki uygulamay\u0131 favorilere ekle / \u00e7\u0131kar": "Add / remove the focused app from favourites",
+"Sayfan\u0131n ba\u015f\u0131na / sonuna git": "Go to the top / bottom of the page",
+"Sayfan\u0131n ba\u015f\u0131na git": "Go to the top of the page",
+"Men\u00fcye odaklan": "Focus the menu",
+"Men\u00fcde \u00f6\u011feler aras\u0131nda gez": "Move between menu items",
+"Men\u00fcden sayfa i\u00e7eri\u011fine ge\u00e7": "Move from the menu to the page content",
+"En soldaki karttan men\u00fcye d\u00f6n": "Return to the menu from the leftmost card",
+"Arama sonu\u00e7lar\u0131nda se\u00e7 ve a\u00e7 (Ctrl K sonras\u0131)": "Pick and open a search result (after Ctrl K)",
+"S\u0131radaki / \u00f6nceki \u00f6\u011feye ge\u00e7": "Move to the next / previous item",
+"Fareye dokunmadan portalda gezin: sayfalar aras\u0131nda ge\u00e7in, uygulamalar aras\u0131nda dola\u015f\u0131n ve istedi\u011finizi an\u0131nda a\u00e7\u0131n.": "Get around the portal without touching the mouse: switch pages, move between apps and open what you need instantly.",
+"K\u0131sayol ara\u2026": "Search shortcuts\u2026",
+"K\u0131sayol ara": "Search shortcuts",
+"Tek tu\u015flu k\u0131sayollar a\u00e7\u0131k": "Single-key shortcuts on",
+"Tek tu\u015flu k\u0131sayollar kapal\u0131": "Single-key shortcuts off",
+"E\u015fle\u015fen k\u0131sayol bulunamad\u0131.": "No matching shortcut found.",
+"H\u0131zl\u0131 ba\u015flang\u0131\u00e7: / ile ara, J ile uygulamalara gir, Enter ile a\u00e7.": "Quick start: press / to search, J to enter the apps, Enter to open one.",
+"Ekran okuyucu veya sesli komut kullan\u0131yorsan\u0131z, yukar\u0131daki anahtarla tek tu\u015flu k\u0131sayollar\u0131 kapatabilirsiniz. Ctrl / Alt ile ba\u015flayanlar a\u00e7\u0131k kal\u0131r.": "If you use a screen reader or voice control, you can turn off single-key shortcuts with the switch above. Ones that start with Ctrl / Alt stay on.",
+"Bir yaz\u0131 alan\u0131ndayken tek tu\u015flu k\u0131sayollar \u00e7al\u0131\u015fmaz; yazman\u0131z engellenmez.": "Single-key shortcuts don't work while you are typing in a field, so typing is never blocked.",
+"kapal\u0131": "off",
+"sonra bir tu\u015f\u2026": "then press a key\u2026",
+"Geri d\u00f6n\u00fclecek sayfa yok": "No page to go back to",
+"T\u00fcm k\u0131sayollar \u2192": "All shortcuts \u2192",
+"T\u00fcm k\u0131sayollar\u0131 g\u00f6r \u2192": "See all shortcuts \u2192",
 ", reklam ki\u015fiselle\u015ftirme amac\u0131yla Google'\u0131n \u00e7erez politikas\u0131na g\u00f6re \u00e7erez yerle\u015ftirebilir. Bu \u00e7erezler Google'\u0131n gizlilik politikas\u0131 kapsam\u0131nda y\u00f6netilir ve MuG\u00f6l PORTAL'\u0131n do\u011frudan kontrol\u00fcnde de\u011fildir.": ", shown on the page, may place cookies for ad personalization in line with Google's cookie policy. These cookies are managed under Google's privacy policy and are not under MuG\u00f6l PORTAL's direct control.",
 "MuG\u00f6l PORTAL kendi b\u00fcnyesinde \u00e7erez (cookie) kullanmaz. Ancak sayfada g\u00f6sterilen": "MuG\u00f6l PORTAL does not use cookies of its own. However, the",
 "20 g\u00fcn \u015fart\u0131 olmadan belgeyi hemen olu\u015fturun.": "Create the certificate right away, without the 20-day requirement.",
@@ -606,7 +649,16 @@
 "Gizlilik politikas\u0131yla ilgili sorular\u0131n\u0131z i\u00e7in:": "For any questions about the privacy policy:",
 "Yeni": "New",
 "Tamam": "OK",
-"Bildirim": "Notification"
+"Bildirim": "Notification",
+"Favorilerim": "My Favorites",
+"Uygulamalarda ara": "Search apps",
+"Bu sayfada ara\u2026": "Search this page\u2026",
+"\u2713 Onayla": "\u2713 Confirm",
+"İçeriğe geç": "Skip to content",
+"Çerez bildirimi": "Cookie notice",
+"Bu site, tercihlerinizi hatırlamak için tarayıcı depolamasını, reklamlar için ise Google çerezlerini kullanır.": "This site uses browser storage to remember your preferences and Google cookies for ads.",
+"Anladım": "Got it",
+"📺 Kumanda: ok tuşlarıyla gez, OK ile aç, Geri ile kapat.": "📺 Remote: move with the arrow keys, OK to open, Back to close."
 };
 
     /* ═════════════ İNGİLİZCE İÇERİK (günün sözü / hadisi / sorusu) ═════════════ */
@@ -675,6 +727,14 @@
     try {
         var saved = localStorage.getItem(LS_KEY);
         if (SUPPORTED.indexOf(saved) >= 0) lang = saved;
+        else {
+            /* İlk ziyaret: tarayıcının dil tercihine göre seç (ör. de-AT → de) */
+            var prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''];
+            for (var pi = 0; pi < prefs.length; pi++) {
+                var code = String(prefs[pi] || '').toLowerCase().split('-')[0];
+                if (SUPPORTED.indexOf(code) >= 0) { lang = code; break; }
+            }
+        }
     } catch (e) {}
     document.documentElement.setAttribute('lang', lang);
 
@@ -750,36 +810,38 @@
        {1},{2} = yakalanan parçalar (sayı değilse çevrilir). "a|b|c" = tekil|az|çok */
     var LPAT = [
         ['badge', /^🏅 Yeni rozet: (.+)$/], ['goTab', /^(.+) sekmesine git$/],
-        ['apps', /^(\d+) Uygulama$/], ['catApps', /^(.+) Kategorisi - (\d+) Uygulama$/],
+        ['apps', /^(\d+) [Uu]ygulama$/], ['catApps', /^(.+) Kategorisi - (\d+) Uygulama$/],
         ['ver', /^Sürüm (.+)$/], ['appVer', /^Uygulama Sürümü (.+)$/],
         ['days', /^(\d+) gün$/], ['daysOf', /^(\d+) \/ (\d+) gün$/], ['streak', /^🔥 (\d+) gün$/],
         ['best', /^🏆 Rekor (\d+)$/], ['useDays', /^(\d+) gün kullan, belgeni kazan$/],
         ['dAgo', /^(\d+) gün önce$/], ['hAgo', /^(\d+) saat önce$/], ['mAgo', /^(\d+) dk önce$/],
         ['all', /^Tümü \((\d+)\)$/], ['res', /^(\d+) sonuç$/], ['step', /^Adım (\d+)$/],
-        ['openApp', /^(.+) uygulamasını aç$/], ['enlarge', /^(.+) — büyütmek için dokun$/]
+        ['openApp', /^(.+) uygulamasını aç$/], ['enlarge', /^(.+) — büyütmek için dokun$/],
+        ['upd', /^Son güncelleme: (\S+) (\d{4}) · (.+)$/],
+        ['ans', /^(.*?)( · )?(Cevaplamak için dokun|Doğru bildin ✓|Cevaplandı)$/]
     ];
     var LT = {
         de: { badge: '🏅 Neues Abzeichen: {1}', goTab: 'Zu „{1}“ wechseln', apps: '{1} App|{1} Apps', catApps: 'Kategorie {1} - {2} App|Kategorie {1} - {2} Apps',
               ver: 'Version {1}', appVer: 'App-Version {1}', days: '{1} Tag|{1} Tage', daysOf: '{1} / {2} Tagen', streak: '🔥 {1} Tag|🔥 {1} Tage',
               best: '🏆 Rekord {1}', useDays: 'Nutze es {1} Tage und erhalte deine Urkunde', dAgo: 'vor {1} Tag|vor {1} Tagen', hAgo: 'vor {1} Std.',
-              mAgo: 'vor {1} Min.', all: 'Alle ({1})', res: '{1} Ergebnis|{1} Ergebnisse', step: 'Schritt {1}', openApp: '{1} öffnen', enlarge: '{1} — zum Vergrößern tippen',
+              mAgo: 'vor {1} Min.', all: 'Alle ({1})', res: '{1} Ergebnis|{1} Ergebnisse', step: 'Schritt {1}', openApp: '{1} öffnen', enlarge: '{1} — zum Vergrößern tippen', upd: 'Zuletzt aktualisiert: {1} {2} · {3}', ans: '{1}{2}{3}',
               greet: { 'Günaydın': 'Guten Morgen', 'İyi günler': 'Guten Tag', 'İyi akşamlar': 'Guten Abend', 'İyi geceler': 'Gute Nacht' } },
         fr: { badge: '🏅 Nouveau badge : {1}', goTab: 'Aller à l’onglet {1}', apps: '{1} appli|{1} applis', catApps: 'Catégorie {1} - {2} appli|Catégorie {1} - {2} applis',
               ver: 'Version {1}', appVer: 'Version de l’appli {1}', days: '{1} jour|{1} jours', daysOf: '{1} / {2} jours', streak: '🔥 {1} jour|🔥 {1} jours',
               best: '🏆 Record {1}', useDays: 'Utilisez-le {1} jours pour obtenir votre certificat', dAgo: 'Il y a {1} jour|Il y a {1} jours', hAgo: 'Il y a {1} h',
-              mAgo: 'Il y a {1} min', all: 'Tout ({1})', res: '{1} résultat|{1} résultats', step: 'Étape {1}', openApp: 'Ouvrir {1}', enlarge: '{1} — touchez pour agrandir',
+              mAgo: 'Il y a {1} min', all: 'Tout ({1})', res: '{1} résultat|{1} résultats', step: 'Étape {1}', openApp: 'Ouvrir {1}', enlarge: '{1} — touchez pour agrandir', upd: 'Dernière mise à jour : {1} {2} · {3}', ans: '{1}{2}{3}',
               greet: { 'Günaydın': 'Bonjour', 'İyi günler': 'Bonjour', 'İyi akşamlar': 'Bonsoir', 'İyi geceler': 'Bonne nuit' } },
         es: { badge: '🏅 Nueva insignia: {1}', goTab: 'Ir a la pestaña {1}', apps: '{1} app|{1} apps', catApps: 'Categoría {1} - {2} app|Categoría {1} - {2} apps',
               ver: 'Versión {1}', appVer: 'Versión de la app {1}', days: '{1} día|{1} días', daysOf: '{1} / {2} días', streak: '🔥 {1} día|🔥 {1} días',
               best: '🏆 Récord {1}', useDays: 'Úsalo {1} días y consigue tu certificado', dAgo: 'Hace {1} día|Hace {1} días', hAgo: 'Hace {1} h',
-              mAgo: 'Hace {1} min', all: 'Todo ({1})', res: '{1} resultado|{1} resultados', step: 'Paso {1}', openApp: 'Abrir {1}', enlarge: '{1} — toca para ampliar',
+              mAgo: 'Hace {1} min', all: 'Todo ({1})', res: '{1} resultado|{1} resultados', step: 'Paso {1}', openApp: 'Abrir {1}', enlarge: '{1} — toca para ampliar', upd: 'Última actualización: {1} {2} · {3}', ans: '{1}{2}{3}',
               greet: { 'Günaydın': 'Buenos días', 'İyi günler': 'Buenas tardes', 'İyi akşamlar': 'Buenas noches', 'İyi geceler': 'Buenas noches' } },
         ru: { badge: '🏅 Новый значок: {1}', goTab: 'Перейти во вкладку «{1}»', apps: '{1} приложение|{1} приложения|{1} приложений',
               catApps: 'Категория {1} - {2} приложение|Категория {1} - {2} приложения|Категория {1} - {2} приложений',
               ver: 'Версия {1}', appVer: 'Версия приложения {1}', days: '{1} день|{1} дня|{1} дней', daysOf: '{1} / {2} дн.', streak: '🔥 {1} день|🔥 {1} дня|🔥 {1} дней',
               best: '🏆 Рекорд {1}', useDays: 'Пользуйтесь {1} дн. и получите грамоту', dAgo: '{1} день назад|{1} дня назад|{1} дней назад',
               hAgo: '{1} ч назад', mAgo: '{1} мин назад', all: 'Все ({1})', res: '{1} результат|{1} результата|{1} результатов', step: 'Шаг {1}',
-              openApp: 'Открыть {1}', enlarge: '{1} — нажмите, чтобы увеличить',
+              openApp: 'Открыть {1}', enlarge: '{1} — нажмите, чтобы увеличить', upd: 'Последнее обновление: {1} {2} · {3}', ans: '{1}{2}{3}',
               greet: { 'Günaydın': 'Доброе утро', 'İyi günler': 'Добрый день', 'İyi akşamlar': 'Добрый вечер', 'İyi geceler': 'Доброй ночи' } }
     };
     function plIdx(n) {
@@ -793,6 +855,16 @@
         if (!L) return null;
         var g = /^(Günaydın|İyi günler|İyi akşamlar|İyi geceler) (.+)$/.exec(k);
         if (g) return L.greet[g[1]] + ' ' + g[2];
+        var dm = new RegExp('^(' + DAYS_RE + '), (\\d+) (' + MONTHS_RE + ')$').exec(k);
+        if (dm) {
+            try {
+                var dd = new Intl.DateTimeFormat(LOC[lang], { day: 'numeric', month: 'long' })
+                    .format(new Date(2023, TR_MONTHS.indexOf(dm[3]), +dm[2]));
+                var wd = T(dm[1]) || dm[1];
+                var out = wd + (lang === 'fr' ? ' ' : ', ') + dd;
+                return out.charAt(0).toUpperCase() + out.slice(1);
+            } catch (e) {}
+        }
         for (var i = 0; i < LPAT.length; i++) {
             var m = LPAT[i][1].exec(k);
             if (!m) continue;
@@ -801,7 +873,8 @@
             var f = forms.length === 1 || num === null ? forms[0] : forms[Math.min(plIdx(num), forms.length - 1)];
             return f.replace(/\{(\d)\}/g, function (_, d) {
                 var v = m[+d];
-                if (/^[\d.]+$/.test(v)) return v;
+                if (v == null) return '';
+                if (/^[\d.]+$/.test(v) || !/\S/.test(v) || v.trim() === '·') return v;
                 var t = T(v);
                 return t == null ? v : t;
             });
@@ -810,12 +883,45 @@
     }
 
     /* Seçili dile göre: kendi dil sözlüğü → kurallar → İngilizce */
-    function T(s) {
-        if (s == null) return null;
-        var k = norm(s), own = EXTRA[lang];
+    /* Ters sözlük: başka bir dilde kalmış metin (ör. önceki dilde kopyalanan
+       başlık "Home") → Türkçe anahtar. Böylece dil değişince o metin de değişir. */
+    var REV = null;
+    function rev(k) {
+        if (!REV) {
+            REV = Object.create(null);
+            Object.keys(NORM).forEach(function (tk) { var v = norm(NORM[tk]); if (!(v in NORM)) REV[v] = REV[v] || tk; });
+            Object.keys(EXTRA).forEach(function (l) {
+                Object.keys(EXTRA[l]).forEach(function (tk) { var v = norm(EXTRA[l][tk] || ''); if (v && !(v in NORM)) REV[v] = REV[v] || tk; });
+            });
+        }
+        if (k in NORM) return null;
+        if (REV[k]) return REV[k];
+        if (!/^MuGöl\b/i.test(k) && REV['MuGöl ' + k]) return REV['MuGöl ' + k].replace(/^MuGöl\s*/, '');
+        return null;
+    }
+    function lookup(k) {
+        var own = EXTRA[lang];
         if (own && own[k]) return own[k];
         var r = locT(k);
-        return r != null ? r : enT(s);
+        return r != null ? r : enT(k);
+    }
+    /* Seçili dile göre: kendi sözlüğü → kurallar → İngilizce → ters sözlük → kısa uygulama adı */
+    function T(s) {
+        if (s == null) return null;
+        var k = norm(s);
+        if (!k) return null;
+        var r = lookup(k);
+        if (r == null) { var tk = rev(k); if (tk) r = lookup(norm(tk)); }
+        if (r == null && !/^MuGöl\b/i.test(k)) {
+            var p = lookup('MuGöl ' + k);
+            if (p != null) r = p.replace(/^MuGöl\s*/, '');
+        }
+        return r;
+    }
+    /* DOM için: Türkçe seçiliyse yalnızca başka dilde kalmış metni Türkçeye döndürür */
+    function X(s) {
+        if (lang !== 'tr') return T(s);
+        return rev(norm(s));
     }
 
     /* Tarayıcının kendi çevirisi (⋮ → Çevir) açıksa metinlere karışma:
@@ -879,14 +985,14 @@
     }
 
     function doText(n) {
-        if (lang === 'tr' || n.nodeType !== 3) return;
+        if (n.nodeType !== 3) return;
         var v = n.nodeValue, rec = textRec.get(n);
         if (rec && v === rec.t) return;                       /* kendi yazdığımız değer */
         if (!v || !/\S/.test(v)) return;
         if (skipNode(n)) return;
         /* Ayrıştırma sürerken, ebeveynin son çocuğu henüz eksik olabilir → bekle */
         if (parsing && n === n.parentNode.lastChild) return;
-        var t = T(v);
+        var t = X(v);
         if (t == null) { if (rec) textRec.delete(n); return; }
         var lead = v.match(/^\s*/)[0], trail = v.match(/\s*$/)[0];
         var out = lead + t + trail;
@@ -896,13 +1002,13 @@
     }
 
     function doAttr(el, name) {
-        if (lang === 'tr' || !el || el.nodeType !== 1) return;
+        if (!el || el.nodeType !== 1) return;
         var v = el.getAttribute(name);
         if (!v || browserTranslated(el)) return;
         var recs = attrRec.get(el), rec = recs && recs[name];
         if (rec && v === rec.t) return;
         if (el.closest && el.closest('[data-no-i18n]')) return;
-        var t = T(v);
+        var t = X(v);
         if (t == null) { if (rec) delete recs[name]; return; }
         if (!recs) { recs = {}; attrRec.set(el, recs); }
         recs[name] = { o: v, t: t };
@@ -911,7 +1017,7 @@
     }
 
     function walk(root) {
-        if (lang === 'tr' || !root) return;
+        if (!root) return;
         if (root.nodeType === 3) { doText(root); return; }
         if (root.nodeType !== 1 && root.nodeType !== 9 && root.nodeType !== 11) return;
         if (root.nodeType === 1) {
@@ -1017,7 +1123,8 @@
         document.documentElement.setAttribute('lang', l);
         if (changed) {
             restoreAll();
-            if (l !== 'tr') { startObserver(); walk(document.documentElement); }
+            if (l !== 'tr') startObserver();
+            walk(document.documentElement);
         }
         applyHead();
         syncUI();
@@ -1067,7 +1174,7 @@
         t: MG_T,
         translate: T,
         onChange: function (fn) { if (typeof fn === 'function') listeners.push(fn); },
-        data: DATA,
+        get data() { var d = (window.MG_LANGS_DATA || {})[lang]; return d && d.quotes ? d : DATA; },
         /* script.js'ten ÖNCE çağrılır: o ana dek ayrıştırılmış her şeyi çevirir */
         flush: function () {
             parsing = false;
@@ -1084,7 +1191,8 @@
     function ready() {
         parsing = false;
         buildPickers();
-        if (lang !== 'tr') { startObserver(); walk(document.documentElement); }
+        if (lang !== 'tr') startObserver();
+        walk(document.documentElement);
         applyHead();
         syncUI();
     }

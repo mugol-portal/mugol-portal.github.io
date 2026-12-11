@@ -583,4 +583,267 @@ window.MG_LANGS.es = {
 "Yeni": "Nuevo", // "New"
 "Tamam": "Aceptar", // "OK"
 "Bildirim": "Notificación", // "Notification"
+"Favorilerim": "Mis favoritos", // "My Favorites"
+"Uygulamalarda ara": "Buscar apps", // "Search apps"
+"Bu sayfada ara…": "Buscar en esta página…", // "Search this page…"
+"✓ Onayla": "✓ Confirmar", // "✓ Confirm"
+"İçeriğe geç": "Saltar al contenido", // "Skip to content"
+"Çerez bildirimi": "Aviso de cookies", // "Cookie notice"
+"Bu site, tercihlerinizi hatırlamak için tarayıcı depolamasını, reklamlar için ise Google çerezlerini kullanır.": "Este sitio usa el almacenamiento del navegador para recordar tus preferencias y cookies de Google para los anuncios.", // "This site uses browser storage to remember your preferences and Google cookies for ads."
+"Anladım": "Entendido", // "Got it"
+"📺 Kumanda: ok tuşlarıyla gez, OK ile aç, Geri ile kapat.": "📺 Mando: muévete con las flechas, OK para abrir, Atrás para cerrar.", // "📺 Remote: move with the arrow keys, OK to open, Back to close."
+};
+
+
+/* Günün sözü / hadisi / sorusu — bu dildeki içerik */
+window.MG_LANGS_DATA = window.MG_LANGS_DATA || {};
+window.MG_LANGS_DATA.es = {
+ "quotes": [
+  {
+   "authorName": "Sabahattin Ali",
+   "text": "Si la vida tiene un solo sentido en este mundo, es amar.",
+   "book": "Madonna con abrigo de piel"
+  },
+  {
+   "authorName": "Fiódor Dostoievski",
+   "text": "Cada uno de nosotros es culpable ante todos, por todos y por todo.",
+   "book": "Los hermanos Karamázov"
+  },
+  {
+   "authorName": "Oğuz Atay",
+   "text": "Las palabras, coronel, no pueden cargar con ciertos significados.",
+   "book": "Juegos peligrosos"
+  },
+  {
+   "authorName": "Nâzım Hikmet",
+   "text": "Vivir no es cosa de broma: hay que vivir con toda seriedad.",
+   "book": "Sobre la vida"
+  },
+  {
+   "authorName": "Cemal Süreya",
+   "text": "La vida es corta, los pájaros vuelan.",
+   "book": "Palabras de amor"
+  },
+  {
+   "authorName": "Oscar Wilde",
+   "text": "La vida imita al arte mucho más que el arte imita a la vida.",
+   "book": "La decadencia de la mentira"
+  },
+  {
+   "authorName": "León Tolstói",
+   "text": "Todas las familias felices se parecen; cada familia infeliz lo es a su manera.",
+   "book": "Anna Karénina"
+  },
+  {
+   "authorName": "Victor Hugo",
+   "text": "La suprema felicidad de la vida es la convicción de ser amado.",
+   "book": "Los miserables"
+  },
+  {
+   "authorName": "Jane Austen",
+   "text": "No hay encanto comparable a la ternura del corazón.",
+   "book": "Emma"
+  },
+  {
+   "authorName": "Charlotte Brontë",
+   "text": "No soy un pájaro y ninguna red me atrapa: soy un ser humano libre con voluntad propia.",
+   "book": "Jane Eyre"
+  },
+  {
+   "authorName": "William Shakespeare",
+   "text": "El mundo entero es un escenario, y todos los hombres y mujeres, simples actores.",
+   "book": "Como gustéis"
+  },
+  {
+   "authorName": "Charles Dickens",
+   "text": "Nadie es inútil en este mundo si aligera la carga de otro.",
+   "book": "Nuestro común amigo"
+  }
+ ],
+ "hadith": [
+  {
+   "text": "Los mejores de vosotros son quienes aprenden el Corán y lo enseñan.",
+   "source": "Bujari"
+  },
+  {
+   "text": "Alá no mira vuestra apariencia ni vuestras riquezas, sino vuestros corazones y vuestras obras.",
+   "source": "Muslim"
+  },
+  {
+   "text": "La oración es el pilar de la religión; quien la abandona ha derribado la religión.",
+   "source": "Tirmidhi"
+  },
+  {
+   "text": "Las acciones se juzgan por las intenciones.",
+   "source": "Bujari y Muslim"
+  },
+  {
+   "text": "Ninguno de vosotros cree de verdad hasta que desea para su hermano lo que desea para sí mismo.",
+   "source": "Bujari"
+  },
+  {
+   "text": "El fuerte no es quien vence a los demás con su fuerza, sino quien se domina en la ira.",
+   "source": "Bujari"
+  },
+  {
+   "text": "Una buena palabra es una caridad.",
+   "source": "Bujari y Muslim"
+  }
+ ],
+ "questions": [
+  {
+   "text": "¿Cuál es el océano más grande de la Tierra?",
+   "cat": "Cultura general",
+   "opts": [
+    "Océano Atlántico",
+    "Océano Índico",
+    "Océano Pacífico",
+    "Océano Ártico"
+   ],
+   "ans": 2
+  },
+  {
+   "text": "¿En qué año cayó el Muro de Berlín?",
+   "cat": "Historia",
+   "opts": [
+    "1985",
+    "1987",
+    "1989",
+    "1991"
+   ],
+   "ans": 2
+  },
+  {
+   "text": "¿A qué velocidad aproximada viaja la luz en el vacío (km/s)?",
+   "cat": "Física",
+   "opts": [
+    "150.000",
+    "300.000",
+    "30.000",
+    "3.000.000"
+   ],
+   "ans": 1
+  },
+  {
+   "text": "¿Cuál es la capital de Australia?",
+   "cat": "Geografía",
+   "opts": [
+    "Sydney",
+    "Melbourne",
+    "Canberra",
+    "Perth"
+   ],
+   "ans": 2
+  },
+  {
+   "text": "¿Cuál es el símbolo químico del oro?",
+   "cat": "Química",
+   "opts": [
+    "Ag",
+    "Au",
+    "Gd",
+    "Fe"
+   ],
+   "ans": 1
+  },
+  {
+   "text": "¿Qué planeta es conocido como el planeta rojo?",
+   "cat": "Astronomía",
+   "opts": [
+    "Venus",
+    "Marte",
+    "Júpiter",
+    "Mercurio"
+   ],
+   "ans": 1
+  },
+  {
+   "text": "¿Quién pintó la Mona Lisa?",
+   "cat": "Arte",
+   "opts": [
+    "Miguel Ángel",
+    "Rafael",
+    "Leonardo da Vinci",
+    "Donatello"
+   ],
+   "ans": 2
+  },
+  {
+   "text": "¿Cuántos continentes hay en la Tierra?",
+   "cat": "Geografía",
+   "opts": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "ans": 2
+  },
+  {
+   "text": "¿Cuál es el desierto cálido más grande del mundo?",
+   "cat": "Geografía",
+   "opts": [
+    "Gobi",
+    "Sahara",
+    "Kalahari",
+    "Arábigo"
+   ],
+   "ans": 1
+  },
+  {
+   "text": "¿Cuál es la sustancia natural más dura?",
+   "cat": "Ciencia",
+   "opts": [
+    "Cuarzo",
+    "Topacio",
+    "Diamante",
+    "Corindón"
+   ],
+   "ans": 2
+  },
+  {
+   "text": "¿Quién escribió «Romeo y Julieta»?",
+   "cat": "Literatura",
+   "opts": [
+    "Charles Dickens",
+    "William Shakespeare",
+    "Jane Austen",
+    "Mark Twain"
+   ],
+   "ans": 1
+  },
+  {
+   "text": "¿Cuál es la fórmula química del agua?",
+   "cat": "Química",
+   "opts": [
+    "CO₂",
+    "H₂O",
+    "O₂",
+    "NaCl"
+   ],
+   "ans": 1
+  },
+  {
+   "text": "¿Cuántos huesos tiene el cuerpo humano adulto?",
+   "cat": "Biología",
+   "opts": [
+    "186",
+    "206",
+    "226",
+    "256"
+   ],
+   "ans": 1
+  },
+  {
+   "text": "¿Cuál es el número primo más pequeño?",
+   "cat": "Matemáticas",
+   "opts": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "ans": 2
+  }
+ ]
 };

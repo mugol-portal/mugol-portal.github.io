@@ -583,4 +583,267 @@ window.MG_LANGS.de = {
 "Yeni": "Neu", // "New"
 "Tamam": "OK", // "OK"
 "Bildirim": "Mitteilung", // "Notification"
+"Favorilerim": "Meine Favoriten", // "My Favorites"
+"Uygulamalarda ara": "Apps durchsuchen", // "Search apps"
+"Bu sayfada ara…": "Auf dieser Seite suchen…", // "Search this page…"
+"✓ Onayla": "✓ Bestätigen", // "✓ Confirm"
+"İçeriğe geç": "Zum Inhalt springen", // "Skip to content"
+"Çerez bildirimi": "Cookie-Hinweis", // "Cookie notice"
+"Bu site, tercihlerinizi hatırlamak için tarayıcı depolamasını, reklamlar için ise Google çerezlerini kullanır.": "Diese Website nutzt den Browserspeicher, um deine Einstellungen zu merken, und Google-Cookies für Werbung.", // "This site uses browser storage to remember your preferences and Google cookies for ads."
+"Anladım": "Verstanden", // "Got it"
+"📺 Kumanda: ok tuşlarıyla gez, OK ile aç, Geri ile kapat.": "📺 Fernbedienung: mit den Pfeiltasten bewegen, OK zum Öffnen, Zurück zum Schließen.", // "📺 Remote: move with the arrow keys, OK to open, Back to close."
+};
+
+
+/* Günün sözü / hadisi / sorusu — bu dildeki içerik */
+window.MG_LANGS_DATA = window.MG_LANGS_DATA || {};
+window.MG_LANGS_DATA.de = {
+ "quotes": [
+  {
+   "authorName": "Sabahattin Ali",
+   "text": "Wenn das Leben auf dieser Welt nur einen Sinn hat, dann ist es zu lieben.",
+   "book": "Die Madonna im Pelzmantel"
+  },
+  {
+   "authorName": "Fjodor Dostojewski",
+   "text": "Jeder von uns ist schuldig vor allen, für alle und für alles.",
+   "book": "Die Brüder Karamasow"
+  },
+  {
+   "authorName": "Oğuz Atay",
+   "text": "Worte, Herr Oberst, können manche Bedeutungen nicht tragen.",
+   "book": "Gefährliche Spiele"
+  },
+  {
+   "authorName": "Nâzım Hikmet",
+   "text": "Leben ist kein Spaß: Man muss es mit großem Ernst leben.",
+   "book": "Über das Leben"
+  },
+  {
+   "authorName": "Cemal Süreya",
+   "text": "Das Leben ist kurz, die Vögel fliegen.",
+   "book": "Worte der Liebe"
+  },
+  {
+   "authorName": "Oscar Wilde",
+   "text": "Das Leben ahmt die Kunst weit mehr nach als die Kunst das Leben.",
+   "book": "Der Verfall der Lüge"
+  },
+  {
+   "authorName": "Lew Tolstoi",
+   "text": "Alle glücklichen Familien gleichen einander, jede unglückliche Familie ist auf ihre eigene Weise unglücklich.",
+   "book": "Anna Karenina"
+  },
+  {
+   "authorName": "Victor Hugo",
+   "text": "Das höchste Glück des Lebens ist die Gewissheit, geliebt zu werden.",
+   "book": "Die Elenden"
+  },
+  {
+   "authorName": "Jane Austen",
+   "text": "Kein Zauber gleicht der Zärtlichkeit des Herzens.",
+   "book": "Emma"
+  },
+  {
+   "authorName": "Charlotte Brontë",
+   "text": "Ich bin kein Vogel, und kein Netz hält mich gefangen; ich bin ein freier Mensch mit einem unabhängigen Willen.",
+   "book": "Jane Eyre"
+  },
+  {
+   "authorName": "William Shakespeare",
+   "text": "Die ganze Welt ist Bühne, und alle Frauen und Männer bloße Spieler.",
+   "book": "Wie es euch gefällt"
+  },
+  {
+   "authorName": "Charles Dickens",
+   "text": "Niemand ist nutzlos auf dieser Welt, der einem anderen die Last erleichtert.",
+   "book": "Unser gemeinsamer Freund"
+  }
+ ],
+ "hadith": [
+  {
+   "text": "Die Besten unter euch sind die, die den Koran lernen und lehren.",
+   "source": "Buchari"
+  },
+  {
+   "text": "Allah schaut nicht auf euer Äußeres und euren Besitz, sondern auf eure Herzen und eure Taten.",
+   "source": "Muslim"
+  },
+  {
+   "text": "Das Gebet ist die Säule der Religion; wer es aufgibt, hat die Religion niedergerissen.",
+   "source": "Tirmidhi"
+  },
+  {
+   "text": "Die Taten werden nach den Absichten beurteilt.",
+   "source": "Buchari & Muslim"
+  },
+  {
+   "text": "Keiner von euch glaubt wirklich, bis er für seinen Bruder liebt, was er für sich selbst liebt.",
+   "source": "Buchari"
+  },
+  {
+   "text": "Stark ist nicht, wer andere mit Kraft bezwingt, sondern wer sich im Zorn beherrscht.",
+   "source": "Buchari"
+  },
+  {
+   "text": "Ein gutes Wort ist eine Spende.",
+   "source": "Buchari & Muslim"
+  }
+ ],
+ "questions": [
+  {
+   "text": "Welcher ist der größte Ozean der Erde?",
+   "cat": "Allgemeinwissen",
+   "opts": [
+    "Atlantik",
+    "Indischer Ozean",
+    "Pazifik",
+    "Arktischer Ozean"
+   ],
+   "ans": 2
+  },
+  {
+   "text": "In welchem Jahr fiel die Berliner Mauer?",
+   "cat": "Geschichte",
+   "opts": [
+    "1985",
+    "1987",
+    "1989",
+    "1991"
+   ],
+   "ans": 2
+  },
+  {
+   "text": "Wie schnell ist Licht im Vakuum ungefähr (km/s)?",
+   "cat": "Physik",
+   "opts": [
+    "150.000",
+    "300.000",
+    "30.000",
+    "3.000.000"
+   ],
+   "ans": 1
+  },
+  {
+   "text": "Was ist die Hauptstadt Australiens?",
+   "cat": "Geografie",
+   "opts": [
+    "Sydney",
+    "Melbourne",
+    "Canberra",
+    "Perth"
+   ],
+   "ans": 2
+  },
+  {
+   "text": "Was ist das chemische Symbol für Gold?",
+   "cat": "Chemie",
+   "opts": [
+    "Ag",
+    "Au",
+    "Gd",
+    "Fe"
+   ],
+   "ans": 1
+  },
+  {
+   "text": "Welcher Planet wird der Rote Planet genannt?",
+   "cat": "Astronomie",
+   "opts": [
+    "Venus",
+    "Mars",
+    "Jupiter",
+    "Merkur"
+   ],
+   "ans": 1
+  },
+  {
+   "text": "Wer malte die Mona Lisa?",
+   "cat": "Kunst",
+   "opts": [
+    "Michelangelo",
+    "Raffael",
+    "Leonardo da Vinci",
+    "Donatello"
+   ],
+   "ans": 2
+  },
+  {
+   "text": "Wie viele Kontinente gibt es auf der Erde?",
+   "cat": "Geografie",
+   "opts": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "ans": 2
+  },
+  {
+   "text": "Welche ist die größte Hitzewüste der Welt?",
+   "cat": "Geografie",
+   "opts": [
+    "Gobi",
+    "Sahara",
+    "Kalahari",
+    "Arabische Wüste"
+   ],
+   "ans": 1
+  },
+  {
+   "text": "Was ist der härteste natürlich vorkommende Stoff?",
+   "cat": "Naturwissenschaft",
+   "opts": [
+    "Quarz",
+    "Topas",
+    "Diamant",
+    "Korund"
+   ],
+   "ans": 2
+  },
+  {
+   "text": "Wer schrieb „Romeo und Julia“?",
+   "cat": "Literatur",
+   "opts": [
+    "Charles Dickens",
+    "William Shakespeare",
+    "Jane Austen",
+    "Mark Twain"
+   ],
+   "ans": 1
+  },
+  {
+   "text": "Wie lautet die chemische Formel von Wasser?",
+   "cat": "Chemie",
+   "opts": [
+    "CO₂",
+    "H₂O",
+    "O₂",
+    "NaCl"
+   ],
+   "ans": 1
+  },
+  {
+   "text": "Wie viele Knochen hat ein erwachsener Mensch?",
+   "cat": "Biologie",
+   "opts": [
+    "186",
+    "206",
+    "226",
+    "256"
+   ],
+   "ans": 1
+  },
+  {
+   "text": "Was ist die kleinste Primzahl?",
+   "cat": "Mathematik",
+   "opts": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "ans": 2
+  }
+ ]
 };
