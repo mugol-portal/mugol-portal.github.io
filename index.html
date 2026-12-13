@@ -146,6 +146,16 @@
     
 
     <link rel="stylesheet" href="style.css">
+    <style id="mg-setting-fix">
+        /* Görünüm Modu: metin dar sütuna sıkışmasın, kontroller alta insin */
+        .setting-item .setting-info > div { min-width: 0; flex: 1 1 auto; }
+        .setting-item--stack { flex-direction: column; align-items: stretch !important; gap: 14px; }
+        .setting-item--stack .setting-info { width: 100%; }
+        .setting-item--stack .font-controls { width: 100%; display: flex; }
+        .setting-item--stack .mg-mode-btn { flex: 1 1 0; min-width: 0; }
+        .setting-item--stack .mg-mode-btn span { white-space: nowrap; }
+        .setting-item h4, .setting-item p { overflow-wrap: break-word; word-break: normal; hyphens: auto; }
+    </style>
 </head>
 <body>
 
@@ -1293,7 +1303,7 @@
                         </label>
                     </div>
 
-                    <div class="setting-item">
+                    <div class="setting-item setting-item--stack">
                         <div class="setting-info">
                             <i class="fas fa-display" aria-hidden="true"></i>
                             <div>
@@ -1334,34 +1344,6 @@
                             </div>
                         </div>
                         <span class="version-badge" id="mgVersionBadge" aria-label="Uygulama Sürümü 9.0.0">Sürüm 9.0.0</span>
-                    </div>
-
-                    <div class="setting-item" style="flex-direction:column; align-items:flex-start; gap:14px;">
-                        <div class="setting-info">
-                            <i class="fas fa-keyboard" aria-hidden="true"></i>
-                            <div>
-                                <h4>Klavye Kısayolları</h4>
-                                <p>Portali daha hızlı kullanmak için kısayolları öğrenin.</p>
-                            </div>
-                        </div>
-                        <div style="display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:10px; width:100%;">
-                            <div style="display:flex;align-items:center;justify-content:space-between;background:var(--bg-body);border:1px solid var(--border-color);border-radius:10px;padding:10px 14px;">
-                                <span style="font-size:0.9rem;font-weight:700;color:var(--text-muted);">Arama Aç</span>
-                                <span style="display:flex;gap:5px;"><kbd style="background:var(--bg-card);border:1px solid var(--border-color);border-radius:6px;padding:3px 8px;font-size:0.8rem;font-weight:800;color:var(--text-main);">Ctrl</kbd><kbd style="background:var(--bg-card);border:1px solid var(--border-color);border-radius:6px;padding:3px 8px;font-size:0.8rem;font-weight:800;color:var(--text-main);">K</kbd></span>
-                            </div>
-                            <div style="display:flex;align-items:center;justify-content:space-between;background:var(--bg-body);border:1px solid var(--border-color);border-radius:10px;padding:10px 14px;">
-                                <span style="font-size:0.9rem;font-weight:700;color:var(--text-muted);">Arama Kapat</span>
-                                <kbd style="background:var(--bg-card);border:1px solid var(--border-color);border-radius:6px;padding:3px 8px;font-size:0.8rem;font-weight:800;color:var(--text-main);">ESC</kbd>
-                            </div>
-                            <div style="display:flex;align-items:center;justify-content:space-between;background:var(--bg-body);border:1px solid var(--border-color);border-radius:10px;padding:10px 14px;">
-                                <span style="font-size:0.9rem;font-weight:700;color:var(--text-muted);">Menüyü Aç/Kapat</span>
-                                <span style="display:flex;gap:5px;"><kbd style="background:var(--bg-card);border:1px solid var(--border-color);border-radius:6px;padding:3px 8px;font-size:0.8rem;font-weight:800;color:var(--text-main);">Ctrl</kbd><kbd style="background:var(--bg-card);border:1px solid var(--border-color);border-radius:6px;padding:3px 8px;font-size:0.8rem;font-weight:800;color:var(--text-main);">B</kbd></span>
-                            </div>
-                            <div style="display:flex;align-items:center;justify-content:space-between;background:var(--bg-body);border:1px solid var(--border-color);border-radius:10px;padding:10px 14px;">
-                                <span style="font-size:0.9rem;font-weight:700;color:var(--text-muted);">Ana Sayfaya Git</span>
-                                <span style="display:flex;gap:5px;"><kbd style="background:var(--bg-card);border:1px solid var(--border-color);border-radius:6px;padding:3px 8px;font-size:0.8rem;font-weight:800;color:var(--text-main);">Ctrl</kbd><kbd style="background:var(--bg-card);border:1px solid var(--border-color);border-radius:6px;padding:3px 8px;font-size:0.8rem;font-weight:800;color:var(--text-main);">H</kbd></span>
-                            </div>
-                        </div>
                     </div>
 
                     <!-- ── TAM EKRAN AYARI ── -->
