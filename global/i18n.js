@@ -12,7 +12,7 @@
 
     var LS_KEY = 'mugol-lang';
     var DEFAULT_LANG = 'en';          /* ← Varsayılan dil: 'en' veya 'tr' */
-    var SUPPORTED = ['en', 'tr', 'de', 'fr', 'es', 'ru'];
+    var SUPPORTED = ['en', 'tr'];
     var NAMES = { tr: 'Türkçe', en: 'English', de: 'Deutsch', fr: 'Français', es: 'Español', ru: 'Русский' };
     var LOC = { en: 'en-US', de: 'de-DE', fr: 'fr-FR', es: 'es-ES', ru: 'ru-RU' };
     /* Temel arayüz çevirileri; burada olmayan metinler İngilizce görünür */
@@ -740,6 +740,14 @@
 
     function norm(s) { return String(s).replace(/\s+/g, ' ').trim(); }
 
+    /* Sonradan eklenen metinler */
+    Object.assign(DICT, {
+        'Arka plan ve renk takımını seçin.': 'Choose the background and color set.',
+        'Okyanus': 'Ocean', 'Orman': 'Forest', 'Gün Batımı': 'Sunset', 'Gül': 'Rose', 'Lavanta': 'Lavender',
+        'Nane': 'Mint', 'Kahve': 'Coffee', 'Limon': 'Lemon', 'Gece': 'Night', 'Grafit': 'Graphite',
+        'Mesajı Kopyala': 'Copy Message'
+    });
+
     var NORM = Object.create(null);
     Object.keys(DICT).forEach(function (k) { NORM[norm(k)] = DICT[k]; });
 
@@ -933,6 +941,15 @@
 
     /* Dil listesi (eski EN/TR düğmelerinin yerine) */
     function buildPickers() {
+        /* Dil seçici arayüzü kaldırıldı: dil tarayıcıdan otomatik seçilir */
+        if (!document.querySelector('.mg-lang-seg') && !document.querySelector('.lang-btn')) {
+            if (!document.getElementById('mgLangStyle')) {
+                var st0 = document.createElement('style'); st0.id = 'mgLangStyle';
+                st0.textContent = 'html:not([lang="tr"]) .mg-sq-site{display:none!important}';
+                document.head.appendChild(st0);
+            }
+            return;
+        }
         var seg = document.querySelector('.mg-lang-seg');
         var old = document.querySelector('.lang-btn');
         [[seg, false], [old && old.parentNode, true]].forEach(function (p) {

@@ -24,7 +24,6 @@
         l: ['page-eglence', 'Eğlence'],
         s: ['page-ayarlar', 'Ayarlar'],
         c: ['page-iletisim', 'İletişim'],
-        p: ['page-profil', 'Profil'],
         d: ['page-destek', 'Destek Ol'],
         k: ['page-kisayollar', 'Klavye Kısayolları']
     };
@@ -59,7 +58,6 @@
                 { keys: [['G', 'L']], text: 'Eğlence', single: true },
                 { keys: [['G', 'S']], text: 'Ayarlar', single: true },
                 { keys: [['G', 'C']], text: 'İletişim', single: true },
-                { keys: [['G', 'P']], text: 'Profil', single: true },
                 { keys: [['G', 'D']], text: 'Destek Ol', single: true },
                 { keys: [['G', 'K']], text: 'Klavye Kısayolları (bu sayfa)', single: true },
                 { keys: [['G', 'B']], text: 'Bir önceki baktığın sayfaya dön', single: true },
