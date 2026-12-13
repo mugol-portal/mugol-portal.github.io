@@ -239,6 +239,28 @@ window.resetContactForm = function() {
         is:       { cat: '🤝 İş Birliği', get text() { return (window.MG_T ? window.MG_T('Merhaba, sizinle iş birliği yapmak istiyorum. Teklifim: ') : 'Merhaba, sizinle iş birliği yapmak istiyorum. Teklifim: '); } },
         tesekkur: { cat: '💬 Diğer', get text() { return (window.MG_T ? window.MG_T('Merhaba, MuGöl PORTAL için teşekkür etmek istedim. ') : 'Merhaba, MuGöl PORTAL için teşekkür etmek istedim. '); } }
     };
+    // Türkçe için ayrıntılı metinler (diğer dillerde yukarıdaki çevrili kısa metinler kullanılır)
+    var TR = {
+        oneri:    'Merhaba,\n\nMuGöl PORTAL için bir önerim var.\n\nÖnerim: \nNeden faydalı olur: \n\nDeğerlendirmenizi rica ederim.',
+        ozellik:  'Merhaba,\n\nPortala yeni bir özellik eklenmesini istiyorum.\n\nÖzellik: \nNerede olmalı: \nNe işime yarayacak: \n\nTeşekkürler.',
+        hata:     'Merhaba,\n\nBir hata ile karşılaştım.\n\nHangi sayfada: \nNe yaptım: \nNe oldu: \nNe olmasını bekliyordum: \n\nCihaz: {cihaz}',
+        destek:   'Merhaba,\n\nBir konuda yardıma ihtiyacım var.\n\nSorunum: \nNe zamandır yaşıyorum: \nDenediklerim: \n\nDönüşünüzü bekliyorum. Teşekkürler.',
+        is:       'Merhaba,\n\nSizinle iş birliği yapmak istiyorum.\n\nBen / kurumum: \nTeklifim: \nİletişim için uygun zaman: \n\nSaygılarımla.',
+        tesekkur: 'Merhaba,\n\nMuGöl PORTAL için teşekkür etmek istedim.\n\nEn çok beğendiğim: \n\nEmeğinize sağlık, başarılar dilerim.'
+    };
+    function device() {
+        var u = navigator.userAgent;
+        var os = /Android/i.test(u) ? 'Android' : /iPhone|iPad/i.test(u) ? 'iOS' : 'Bilgisayar';
+        var br = /Edg/.test(u) ? 'Edge' : /SamsungBrowser/.test(u) ? 'Samsung Internet' : /Firefox/.test(u) ? 'Firefox' : /Chrome/.test(u) ? 'Chrome' : /Safari/.test(u) ? 'Safari' : 'tarayıcı';
+        return os + ', ' + br + ', ekran ' + screen.width + 'x' + screen.height;
+    }
+    Object.keys(TR).forEach(function (k) {
+        var other = Object.getOwnPropertyDescriptor(TPL[k], 'text').get;
+        Object.defineProperty(TPL[k], 'text', { get: function () {
+            var tr = !window.MG_I18N || window.MG_I18N.lang() === 'tr';
+            return tr ? TR[k].replace('{cihaz}', device()) : other();
+        } });
+    });
     var lastTpl = '';   // mesaja en son eklenen şablon metni
 
     function setActive(key) {
@@ -1657,6 +1679,7 @@ window.closeAdblockWarning = function() {
                 s.lastDay = dayNum(); s.last = today(); s.best = Math.max(s.best || 0, s.count);
             } else { s.count = 0; }
             s.answeredDay = today(); s.chosen = chosen; s.ok = r.ok;
+            s.total = (s.total || 0) + 1; s.right = (s.right || 0) + (r.ok ? 1 : 0);
             save(s);
         }
         paintStreak(); refreshCard(); resultMessage(r, chosen, true);

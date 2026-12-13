@@ -8,7 +8,7 @@
 'use strict';
 
 var CACHE_PREFIX = 'mugol-mobil-';
-var CACHE_NAME   = CACHE_PREFIX + 'v19';   /* Değişiklik yayınlarken sürümü artır: v2, v3 … */
+var CACHE_NAME   = CACHE_PREFIX + 'v24';   /* Değişiklik yayınlarken sürümü artır: v2, v3 … */
 var NAV_TIMEOUT  = 4000;                  /* Ağ bu sürede yanıt vermezse önbellekten aç */
 
 /* Konumlar sw.js'e göre çözülür */
@@ -19,11 +19,9 @@ var SHELL = [
     'favicon.ico',
     'style.css',
     'script.js',
-    'global/lang-de.js',       /* dil dosyaları — index.html'deki sırayla */
-    'global/lang-fr.js',
-    'global/lang-es.js',
-    'global/lang-ru.js',
     'global/i18n.js',
+    'global/themes.js',
+    'global/contact.js',
     'global/tv.js',
     'global/site-extras.js',
     'global/keyboard.js',
