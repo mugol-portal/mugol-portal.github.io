@@ -525,15 +525,15 @@
                         <i class="fas fa-chevron-right cat-arrow" aria-hidden="true"></i>
                     </div>
 
-                    <div class="category-card" role="button" tabindex="0" data-target="page-eglence" aria-label="Eğlence Kategorisi - 3 Uygulama">
+                    <div class="category-card" role="button" tabindex="0" data-target="page-eglence" aria-label="Eğlence Kategorisi - 2 Uygulama">
                         <div class="cat-icon-wrap" style="background: linear-gradient(135deg, #FF5630, #FF8B00);" aria-hidden="true">
                             <i class="fas fa-gamepad"></i>
                         </div>
                         <div class="cat-info">
                             <h3>Eğlence</h3>
-                            <p>Oyunlar ve eğlenceli uygulamalar</p>
+                            <p>Eğlenceli uygulamalar</p>
                         </div>
-                        <span class="cat-count">3 Uygulama</span>
+                        <span class="cat-count">2 Uygulama</span>
                         <i class="fas fa-chevron-right cat-arrow" aria-hidden="true"></i>
                     </div>
                 </div>
@@ -768,12 +768,6 @@
                              data-ad-format="banner"></ins>
                     </div>
 
-                    <a href="https://mugol-portal.github.io/Mugol.games/" class="tumuu-tile" data-cat="eglence" style="animation-delay:0.9s;">
-                        <div class="tumuu-icon-wrap">
-                            <img loading="lazy" src="images/games.png" alt="" class="tumuu-icon" onerror="this.src='https://ui-avatars.com/api/?name=Oyun&background=FF5630&color=fff&rounded=true&bold=true'">
-                        </div>
-                        <span class="tumuu-label">MuGöl GAMES</span>
-                    </a>
 
                     <a href="https://mugol-portal.github.io/mugol-turkce/" class="tumuu-tile" data-cat="egitim" style="animation-delay:1.025s;">
                         <div class="tumuu-icon-wrap">
@@ -1192,17 +1186,6 @@
                     <button class="mg-vt-btn" id="eglenceListBtn" onclick="setViewMode('eglence','list')" aria-label="Liste görünümü"><i class="fas fa-list"></i><span>Liste</span></button>
                 </div>
                 <div class="app-grid" id="eglenceGrid">
-                    <a href="https://mugol-portal.github.io/Mugol.games/" class="app-card" style="animation-delay: 0s;">
-                        <div class="app-card-header">
-                            <img loading="lazy" src="images/games.png" alt="" class="app-icon-img" onerror="this.src='https://ui-avatars.com/api/?name=Oyun&background=FF5630&color=fff&rounded=true&bold=true'">
-                            <div class="app-info"><h3>MuGöl GAMES</h3></div>
-                        </div>
-                        <p class="app-desc">Boş vakitlerinizi değerlendirebileceğiniz eğlenceli oyunlar.</p>
-                        <div class="app-card-footer">
-                            <span class="app-tag" data-cat="Eğlence">Eğlence</span>
-                            <div class="launch-btn" aria-hidden="true"><span class="btn-label">Aç</span><i class="fas fa-arrow-right"></i></div>
-                        </div>
-                    </a>
 
                     <a href="https://mugol-portal.github.io/mugol-.iq/" class="app-card" style="animation-delay: 0.3s;">
                         <div class="app-card-header">
@@ -2314,7 +2297,7 @@
            9. APP KART ROZETLERİ
         ──────────────────────────────────── */
         var newPaths  = ['ozgecmis', 'mugol-qr'];
-        var hotPaths  = ['mugol.havadurumu', 'mugol.ekonomi', 'Mugol.games'];
+        var hotPaths  = ['mugol.havadurumu', 'mugol.ekonomi'];
         var starPaths = ['MuGol.bugun', 'mugol.notdefteri'];
 
         document.querySelectorAll('.app-card').forEach(function (card) {
@@ -4167,7 +4150,7 @@
     var rm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (rm) { box.remove(); return; }
     var lite = document.documentElement.classList.contains('mg-lite');
-    var n = lite ? 12 : 30, apps = ['takvim','hava','ai','haber','saglik','ekonomi','notdefteri','games','imsak','hesap'];
+    var n = lite ? 12 : 30, apps = ['takvim','hava','ai','haber','saglik','ekonomi','notdefteri','imsak','hesap'];
     var frag = document.createDocumentFragment();
     for (var i = 0; i < n; i++) {
         var far = Math.random(), size = 18 + (1 - far) * 30, t = 2.4 + far * 3.6;

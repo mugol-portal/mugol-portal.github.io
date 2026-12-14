@@ -369,7 +369,6 @@ a:focus-visible {
 .app-card[href*="qr"]::before,
 .app-card[href*="ozgecmis"]::before { --card-accent: #00B8D9;
 }
-.app-card[href*="games"]::before,
 .app-card[href*="radyo"]::before,
 .app-card[href*="tv"]::before,
 .app-card[href*="sokak"]::before { --card-accent: #FF5630;
@@ -2628,7 +2627,6 @@ body {
 .app-card[href*="qr"]::before,
 .app-card[href*="ozgecmis"]::before { --card-accent: #0284c7 !important;
 }
-.app-card[href*="games"]::before,
 .app-card[href*="radyo"]::before,
 .app-card[href*="tv"]::before,
 .app-card[href*="sokak"]::before { --card-accent: #dc2626 !important;
@@ -5550,7 +5548,7 @@ textarea::placeholder { color: var(--text-muted); opacity: 0.75;
             background-clip: text;
             font-weight: 900 !important;
 }
-/* ── AdSense Reklam Alanı (MuGöl GAMES stili) ── */
+/* ── AdSense Reklam Alanı ── */
 .mg-admob-wrap {
             grid-column: 1 / -1;
             display: flex;
