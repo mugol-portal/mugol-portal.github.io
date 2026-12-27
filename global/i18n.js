@@ -189,6 +189,8 @@
 "Mobil, tablet veya masa\u00fcst\u00fc d\u00fczenini se\u00e7in.": "Choose a mobile, tablet or desktop layout.",
 "Modern ve kapsaml\u0131 dijital e\u011fitim portal\u0131 eri\u015fimi.": "Access to a modern, comprehensive digital education portal.",
 "MuG\u00f6l Dijital Pano": "MuG\u00f6l Digital Board",
+"MuG\u00f6l Bilgi Ekran\u0131": "MuG\u00f6l Info Screen",
+"G\u00fcncel bilgileri tek ekranda g\u00f6r\u00fcnt\u00fcleyin.": "View up-to-date information on a single screen.",
 "MuG\u00f6l Edebiyat": "MuG\u00f6l Literature",
 "MuG\u00f6l Ekonomi": "MuG\u00f6l Economy",
 "MuG\u00f6l Haber": "MuG\u00f6l News",
