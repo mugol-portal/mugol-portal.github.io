@@ -525,6 +525,7 @@ function buildSearchIndex() {
         searchIndex.push({
             name: card.querySelector('h3')?.textContent || '',
             img: card.querySelector('img')?.src || '',
+            fb: card.querySelector('img')?.getAttribute('data-fb') || '',
             url: card.getAttribute('href')
         });
     });
@@ -559,7 +560,7 @@ function renderSearchResults(q) {
     resultsEl.innerHTML = list.map(item => `
         <div class="mg-search-item" data-url="${mgEsc(item.url)}" data-name="${mgEsc(item.name)}" data-img="${mgEsc(item.img)}"
              style="display:flex;align-items:center;gap:14px;padding:12px 10px;border-radius:14px;cursor:pointer;transition:background .15s;">
-            ${item.img ? `<img src="${mgEsc(item.img)}" alt="" style="width:36px;height:36px;border-radius:10px;object-fit:cover;border:1px solid var(--border-color);">` : `<div style="width:36px;height:36px;border-radius:10px;background:var(--bg-body);display:flex;align-items:center;justify-content:center;"><i class="fas fa-th-large" style="color:var(--primary-color);font-size:1rem;"></i></div>`}
+            ${item.img ? `<img src="${mgEsc(item.img)}" data-fb="${mgEsc(item.fb)}" onerror="if(this.dataset.fb){this.src=this.dataset.fb;this.dataset.fb=''}" alt="" style="width:36px;height:36px;border-radius:10px;object-fit:cover;border:1px solid var(--border-color);">` : `<div style="width:36px;height:36px;border-radius:10px;background:var(--bg-body);display:flex;align-items:center;justify-content:center;"><i class="fas fa-th-large" style="color:var(--primary-color);font-size:1rem;"></i></div>`}
             <span style="font-weight:800;color:var(--text-main);font-size:.95rem;">${mgEsc(item.name)}</span>
             <i class="fas fa-arrow-right" style="margin-left:auto;color:var(--text-muted);font-size:.8rem;"></i>
         </div>`).join('');
